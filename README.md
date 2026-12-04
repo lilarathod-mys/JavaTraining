@@ -1,4 +1,4 @@
-# Java Programs - ICT Academy
+# Java Programs - For training
 
 Source code for every programming example in **Stage 1 / Topic 1 - Java Basics**.
 Each session has its own topic-numbered package under **`com.bri8`**.
