@@ -38,6 +38,10 @@ JavaProgramsICT/
 | 4 - Simple Java Programs | `com.bri8.topic4.programs` |
 | 5 - Control Structures, Arrays and Multidimensional Array | `com.bri8.topic5.arrays.<group>` (8 sub-packages) |
 
+A separate STAGE 1 topic uses `com.bri8.topic4.exceptions` for the
+**Topic 4 - Exception Handling** programs (see below). The existing
+`com.bri8.topic4.programs` package belongs to Topic 1 / Session 4.
+
 ## Requirements
 
 - **JDK 21** (tested with OpenJDK 21)
@@ -66,7 +70,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\compile-all.ps1
 powershell -NoProfile -ExecutionPolicy Bypass -File .\run-demos.ps1
 ```
 
-All 85 source files are split across the five `com.bri8.topicN.*` packages and
+All source files are split across the `com.bri8.topicN.*` packages and
 compile with `--release 21` without errors or warnings.
 
 ## Run a program
@@ -262,6 +266,42 @@ java -cp build com.bri8.topic1.intro.NoMainStaticBlockDemo
 | 71-72 | Ragged arrays | `RaggedArrayDemo.java` |
 | 79 | Passing a two-dimensional array to methods | `PassTwoDimensionalArrayDemo.java` |
 | 80 | Three-dimensional array | `ThreeDimensionalArrayDemo.java` |
+
+---
+
+## STAGE 1 / Topic 4 - Exception Handling
+
+**Package:** `com.bri8.topic4.exceptions`
+**Source PPTs:** `STAGE 1/Topic 4 - Exception Handling in Java` (Sessions 1-4)
+
+| Session / slide | Program / concept | File |
+|---|---|---|
+| 1 / 4 | Unhandled division by zero (runtime error) | `DivisionByZeroDemo.java` |
+| 1 / 5-7, 10-11; 2 / 2 | Exception hierarchy; checked vs. unchecked vs. `Error` | `ExceptionHierarchyDemo.java` |
+| 1 / 8, 10 | `ArithmeticException`, `NullPointerException`, `ArrayIndexOutOfBoundsException` | `UncheckedExceptionsDemo.java` |
+| 1 / 11-12 | Checked exceptions (`IOException`, `InterruptedException`) | `CheckedExceptionDemo.java` |
+| 1 / 9 | `try`, `catch`, `throw`, `throws`, `finally` in one program | `ExceptionKeywordsDemo.java` |
+| 2 / 6 | Single try and catch block (slide typos corrected) | `SingleTryCatchDemo.java` |
+| 2 / 7 | Nested try blocks with an outer catch | `NestedTryBlockDemo.java` |
+| 2 / 8 | Multiple catch blocks, specific before general | `MultipleCatchBlocksDemo.java` |
+| 3 / 2-4 | Declaring (`throws`) and throwing (`throw`) exceptions | `ThrowThrowsDemo.java` |
+| 3 / 5 | Rethrowing an exception after logging it | `RethrowExceptionDemo.java` |
+| 3 / 6 | `finally` clause (runs even after a `return`) | `FinallyClauseDemo.java` |
+| 3 / 7-8 | Custom unchecked exception `AgeException` | `AgeExceptionDemo.java` |
+| 4 / 2-3 | try-with-resources with one `FileOutputStream` | `TryWithResourcesDemo.java` |
+| 4 / 4-5 | try-with-resources with two resources | `TryWithResourcesMultipleDemo.java` |
+| 4 / 6 | try-with-resources plus `finally` (closing order) | `TryWithResourcesFinallyDemo.java` |
+| 4 / 9-10 | Custom checked exception `InvalidAgeException` (voting age) | `InvalidAgeExceptionDemo.java` |
+| 4 / 11 | Simplest custom exception `MyCustomException` | `MyCustomExceptionDemo.java` |
+
+Run one example with:
+
+```powershell
+java -cp build com.bri8.topic4.exceptions.DivisionByZeroDemo
+```
+
+The file-writing demos use a temporary file from `java.io.tmpdir`, so they do
+not create files inside the project.
 
 ---
 
